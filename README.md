@@ -1,0 +1,1 @@
+Wanted to create an easy interface to view some market data of the top 5 crypto currencies by market cap
